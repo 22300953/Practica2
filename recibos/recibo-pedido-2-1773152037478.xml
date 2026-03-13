@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reciboCompra>
+    <pedido>
+        <id>2</id>
+        <fecha>2026-03-10T14:13:57.478Z</fecha>
+        <cliente>
+            <nombre>Juan</nombre>
+            <telefono>5465546546</telefono>
+        </cliente>
+        <entrega>
+            <tipo>Entrega a domicilio</tipo>
+            <domicilio>heifuhwuiih</domicilio>
+        </entrega>
+        <pago>
+            <metodo>Tarjeta</metodo>
+        </pago>
+        <nota>pvto el que lo lea</nota>
+    </pedido>
+    <resumen>
+        <totalArticulos>2</totalArticulos>
+        <totalCompra>845.00</totalCompra>
+    </resumen>
+    <carrito>
+    <item>
+            <id>2</id>
+            <nombre>Pastel de Fresas con Crema</nombre>
+            <porciones>10 porciones</porciones>
+            <sucursal>Baked Bliss - Sucursal Plaza del Lago</sucursal>
+            <cantidad>1</cantidad>
+            <precioUnitario>395.00</precioUnitario>
+            <subtotal>395</subtotal>
+        </item>
+    <item>
+            <id>3</id>
+            <nombre>Pastel Tres Leches</nombre>
+            <porciones>14 porciones</porciones>
+            <sucursal>Baked Bliss - Sucursal Norte</sucursal>
+            <cantidad>1</cantidad>
+            <precioUnitario>450.00</precioUnitario>
+            <subtotal>450</subtotal>
+        </item>
+    </carrito>
+</reciboCompra>

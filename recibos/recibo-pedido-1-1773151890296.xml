@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reciboCompra>
+    <pedido>
+        <id>1</id>
+        <fecha>2026-03-10T14:11:30.296Z</fecha>
+        <cliente>
+            <nombre>Cliente Docker</nombre>
+            <telefono>5551234567</telefono>
+        </cliente>
+        <entrega>
+            <tipo>Domicilio</tipo>
+            <domicilio>Calle Principal 123</domicilio>
+        </entrega>
+        <pago>
+            <metodo>Tarjeta</metodo>
+        </pago>
+        <nota>Prueba automatizada</nota>
+    </pedido>
+    <resumen>
+        <totalArticulos>3</totalArticulos>
+        <totalCompra>780.00</totalCompra>
+    </resumen>
+    <carrito>
+    <item>
+            <id>1</id>
+            <nombre>Pastel de Chocolate Supremo</nombre>
+            <porciones>12 porciones</porciones>
+            <sucursal>Centro</sucursal>
+            <cantidad>1</cantidad>
+            <precioUnitario>420</precioUnitario>
+            <subtotal>420</subtotal>
+        </item>
+    <item>
+            <id>3</id>
+            <nombre>Gelatina de Mango Tropical</nombre>
+            <porciones>8 porciones</porciones>
+            <sucursal>Norte</sucursal>
+            <cantidad>2</cantidad>
+            <precioUnitario>180</precioUnitario>
+            <subtotal>360</subtotal>
+        </item>
+    </carrito>
+</reciboCompra>

@@ -1,0 +1,385 @@
+
+    body {
+      padding-top: 130px; /* espacio para la navbar fija */
+      background-color:#fdf3dd;  
+    }
+    .sidebar {
+      position: sticky;
+      top: 80px;
+      height: calc(100vh - 80px);
+    }
+  .navbar {
+    background-color: #3d2500; /* marrón */
+    height: 80px;
+  }
+
+  .navbar-brand img {
+    height: 80px; /* Tamaño del logo */
+  }
+
+  .navbar-brand span {
+    font-size: 1.6rem;
+    color: #fdf3dd; /* beige claro */
+    font-weight: 600;
+  }
+
+  /* Links de la barra de navegación superior */
+.navbar .nav-link {
+  color: #fdf3dd !important;  /* color letra navegacion */
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.navbar .nav-link:hover {
+  color: #f7abc5 !important;  /* color de hover */
+}
+
+/* Links de la barra lateral */
+.sidebar .nav-link {
+  color: #3d2500 !important;  /* color letra izquierda */
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.sidebar .nav-link:hover {
+  color: #c4a000 !important; /* hover izquierdo */
+}
+    .navbar,
+    .navbar-collapse {
+      background-color: #3d2500 !important;
+    }
+
+    .sidebar {
+  position: sticky;
+  top: 80px;
+  height: calc(100vh - 80px);
+  background-color: #fdf3dd; /* mismo tono que el fondo */
+  border-right: 2px solid #e4cda4;
+}
+.navbar .container-fluid {
+  background-color: #3d2500 !important;
+}
+
+
+.card {
+  background-color: #ffe7c2; 
+  color: #000000; /* texto blanco para contraste */
+  border: 2px solid #ffe7c2; 
+  height: 300px;
+  border-radius: 8px; /* opcional: bordes redondeados */
+  margin-bottom: 10px; /* espacio entre tarjetas */
+   margin-right: 20px; /* espacio a la derecha de cada tarjeta */
+   max-width: 390px;   /* deja que sea flexible */
+    width: 100%;
+}
+
+/* Inputs bonitos */
+.card select
+{
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #cfae78; /* línea cálida */
+  background-color: transparent;
+  padding: 8px 4px;
+  color: #3d2500;
+  font-size: 1rem;
+  border-radius: 0;
+  transition: all .25s ease;
+}
+
+.card .card-title,
+.card p {
+  color: #000000; /* asegurar que título y texto sean blancos */
+}
+
+.btn-outline-brown {
+  border-color: #3d2500; /* ajustar borde del botón si quieres contraste */
+  color: #3d2500;
+}
+
+.btn-outline-brown:hover {
+  background-color: #fdf3dd;
+  color: #3d2500;
+}
+
+.card-img-left {
+  width: 40%; /* ancho de la imagen */
+  height: auto;
+  object-fit: cover;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+   border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  margin: 10px; /* margen arriba y abajo para que no toque */
+}
+
+/* ---- Carrito ---- */
+
+.carrito-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 0 3rem;
+  margin-top: 100px;
+}
+
+/* Sección izquierda (productos) */
+.carrito-productos {
+  flex: 2;
+}
+
+.carrito-header {
+  display: flex;
+  align-items: center;
+  font-size: 1.8rem;
+  color: #3d2500;
+  border-bottom: 2px solid #3d2500;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.carrito-header i {
+  font-size: 2rem;
+  margin-right: 10px;
+}
+
+.producto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #3d2500;
+  padding: 15px 0;
+}
+
+.producto img {
+  width: 90px;
+  height: 90px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.producto-info {
+  flex: 1;
+}
+
+.producto-titulo {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #3d2500;
+}
+
+.producto-detalle {
+  color: #3d2500;
+  font-size: 0.95rem;
+}
+
+.producto-acciones {
+  text-align: right;
+  color: #3d2500;
+}
+
+.producto-acciones i {
+  cursor: pointer;
+  margin: 0 5px;
+}
+
+.carrito-total {
+  text-align: right;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #3d2500;
+}
+
+.btn-pedido {
+  background-color: #3d2500;
+  color: #fdf3dd;
+  border: none;
+  padding: 10px 25px;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.btn-pedido:hover {
+  background-color: #f7abc5;
+  color: #3d2500;
+}
+/* Panel derecho (formulario) */
+.carrito-form {
+  flex: 1;
+  background-color: #ffe7c2;
+  border: 2px solid #e4cda4;
+  border-radius: 12px;
+  padding: 22px;
+  color: #3d2500;
+  position: relative;
+  box-shadow: 0px 4px 8px rgba(90, 60, 20, 0.15);
+}
+
+.carrito-form h5 {
+  display: flex;
+  align-items: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #3d2500;
+}
+
+.carrito-form h5 i {
+  font-size: 1.8rem;
+  margin-right: 10px;
+  color: #3d2500;
+}
+
+/* Etiquetas */
+.carrito-form label {
+  font-weight: 600;
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+}
+
+/* Inputs bonitos */
+.carrito-form input,
+.carrito-form select,
+.carrito-form textarea {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #cfae78; /* línea cálida */
+  background-color: transparent;
+  padding: 8px 4px;
+  color: #3d2500;
+  font-size: 1rem;
+  border-radius: 0;
+  transition: all .25s ease;
+}
+
+/* Efecto hover */
+.carrito-form input:hover,
+.carrito-form select:hover,
+.carrito-form textarea:hover {
+  border-bottom-color: #b08956;
+}
+
+/* Enfocado */
+.carrito-form input:focus,
+.carrito-form select:focus,
+.carrito-form textarea:focus {
+  border-bottom-color: #8a5b25; /* café más oscuro */
+  outline: none;
+  box-shadow: 0 3px 6px rgba(138, 91, 37, 0.25);
+}
+
+/* Para que el textarea no muestre borde feo */
+.carrito-form textarea {
+  resize: none;
+}
+
+
+
+/* Esquina decorativa más estética */
+.corner-deco {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  width: 22px;
+  height: 22px;
+  border-bottom: 3px solid #a6773d;
+  border-right: 3px solid #a6773d;
+  border-radius: 0 0 6px 0;
+  opacity: 0.7;
+}
+
+/* -------Sección sucursales------------ */
+.sucursales-container {
+  background-color: #fdf3dd;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px 80px;
+  padding: 40px 60px;
+  color: #3d2500;
+  font-family: 'Arial', sans-serif;
+}
+
+.sucursal {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.icono-panaderia {
+  background-color: #3d2500;
+  color: #fdf3dd;
+  font-size: 24px;
+  padding: 10px 12px;
+  border-radius: 5px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.contenido-sucursal h3 {
+  font-weight: 700;
+  font-size: 18px;
+  margin: 0 0 8px 0;
+}
+
+.contenido-sucursal p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.nosotros-section {
+  background-color: #fdf3dd; /* tono beige claro */
+  padding: 40px 60px;
+  color: #3d2500;
+  font-family: 'Arial', sans-serif;
+}
+
+.nosotros-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.texto-nosotros {
+  flex: 1 1 500px;
+  max-width: 600px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-right: 40px;
+}
+
+.redes-sociales {
+  margin-top: 30px;
+}
+
+.redes-sociales a {
+  color: #3d2500;
+  font-size: 2.8rem;
+  margin-right: 30px;
+  transition: color 0.3s ease;
+  text-decoration: none;
+}
+
+.redes-sociales a:hover {
+  color: #f7abc5;
+}
+
+.imagen-nosotros {
+  flex: 1 1 300px;
+  max-width: 350px;
+  text-align: center;
+}
+
+.imagen-nosotros img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  border-radius: 50% / 70%; /* ovalada */
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(90, 60, 20, 0.3);
+}
+
